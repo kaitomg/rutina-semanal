@@ -1,1 +1,21 @@
-# rutina-semanal
+<h1>Mi rutina semanal</h1>
+<table>
+    <td>
+        <p>lunes</p>
+        <p>martes</p>
+        <p>miercoles</p>
+        <p>jueves</p>
+        <p>viernes</p>
+        <p>sabado</p>
+        <p>domingo</p>
+    </td>
+    <tr>
+        <p>voley</p>
+        <p>correr</p>
+        <p>ejercicio</p>
+        <p>comer</p>
+        <p>dormir</p>
+        <p>correr</p>
+        <p>voley</p>
+    </tr>
+</table>
